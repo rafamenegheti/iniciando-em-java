@@ -1,0 +1,11 @@
+package com.rafael.orientacaoAObjetos;
+
+public class Maternidade {
+	public Pessoa nacer(String nome, String sexo) {
+		Pessoa pessoa = new Pessoa();
+		pessoa.setNome(nome);
+		pessoa.setSexo(sexo);
+
+		return pessoa;
+	}
+}

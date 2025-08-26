@@ -1,0 +1,8 @@
+package com.rafael.logica;
+
+public class RepeticaoEDecisaoJuntos {
+	public static void main(String[] args) {
+		
+		for(int posicao = 1; posicao < 10; posicao++)
+	}
+}

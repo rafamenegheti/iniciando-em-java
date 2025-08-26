@@ -1,0 +1,25 @@
+package com.rafael.orientacaoAObjetos;
+
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+
+public class CadastroDePessoa {
+	public static void main(String[] args) throws ParseException {
+		
+		ArrayList<Pessoa> pessoaList = new ArrayList<>();
+		
+		Maternidade maternidade = new Maternidade();
+		
+		maternidade.nascer("Zumba Games", "masculino")
+		
+		Pessoa zumba = new Pessoa();
+		zumba.setNome("Zumba Games");
+		zumba.setDataDeNascimento(new SimpleDateFormat("dd/MM/yyyy").parse("21/05/1977"));
+		zumba.setSexo("masculino");
+		zumba.mudarSexo("feminino", "Zumira Games");
+		zumba.casar("Games", "Offices");
+		
+		System.out.println(zumba);
+	}
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;spring-bot-basico/docker-compose.yml&apos; to &apos;docker-compose.yaml&apos;" description="Rename resource &apos;docker-compose.yml&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="docker-compose.yml" name="docker-compose.yaml" stamp="1756172877111" updateReferences="true"/>
+</session>

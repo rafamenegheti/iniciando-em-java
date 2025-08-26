@@ -1,0 +1,7 @@
+package com.rafael.orientacaoAObjetos;
+
+public class Maternidade {
+	public static void main(String[] args) {
+		
+	}
+}

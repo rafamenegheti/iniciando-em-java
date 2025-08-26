@@ -1,0 +1,18 @@
+package com.rafael.orientacaoAObjetos;
+
+import java.util.Date;
+
+public class Pessoa {
+	String nome;
+	Date dataDeNascimento;
+	String sexo;
+	
+	void mudarSexo(String novoSexo, String novoNome) {
+		sexo = novoSexo;
+		nome = novoNome;
+	};
+	
+	void casar(String antigoSobrenome, String novoSobrenome) {
+		nome.replace(antigoSobrenome, novoSobrenome);
+	}
+}

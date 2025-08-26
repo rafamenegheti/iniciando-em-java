@@ -1,0 +1,33 @@
+package com.rafael.logica;
+
+public class EstruturaDeDecisao {
+    public static void main(String[] args) {
+    	numeroPar();
+    	stringIgual();
+    }
+
+	private static void numeroPar() {
+		Integer numero = 2;
+    	
+        if(numero % 2 == 0) {
+            System.out.println("par");
+        } else {
+            System.out.println("impar"); 
+        }
+	}
+	
+	private static void stringIgual() {
+		String frase = "Hoje é terça feira";
+    	
+        if(frase.contains("segunda feira")) {
+            System.out.println("tristeza");
+        } else if(frase.contains(
+        		"sexta feira") || 
+        		frase.contains("sabado") || 
+        		frase.contains("domingo")) {
+            System.out.println("dia de alegria"); 
+        } else {
+        	System.out.print("dia normal");
+        }
+	}
+}

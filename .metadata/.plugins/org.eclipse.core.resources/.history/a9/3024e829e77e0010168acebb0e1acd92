@@ -1,0 +1,65 @@
+package com.rafael.logica;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+
+public class EstruturaDeRepeticao {
+	public static void main(String[] args) {
+		//fibonacci(10);
+		//listaDePalavras();
+		//forClassico();
+		invertString();
+	}
+
+	private static void listaDePalavras() {
+		ArrayList<String> palavraList = new ArrayList<>();
+
+		palavraList.add("Zumba");
+		palavraList.add("Games");
+		palavraList.add("Jose");
+		palavraList.add("Lucas");
+
+		for (String palavra : palavraList) {
+			System.out.println(palavra);
+		}
+
+		palavraList.forEach(palavra -> {
+			System.out.println(palavra);
+		});
+	}
+
+	private static void forClassico() {
+		ArrayList<String> palavraList = new ArrayList<>();
+
+		palavraList.add("Zumba");
+		palavraList.add("Games");
+		palavraList.add("Jose");
+		palavraList.add("Lucas");
+
+		for (int i = 0; i < palavraList.size(); i++) {
+			System.out.println(palavraList.get(i));
+		}
+	}
+
+	private static void fibonacci(int numero) {
+		ArrayList<Integer> fibonacci = new ArrayList<>(Arrays.asList(0, 1));
+
+		for (int i = 2; i < numero; i++) {
+			fibonacci.add(fibonacci.get(i - 1) + fibonacci.get(i - 2));
+		}
+
+		System.out.print(fibonacci);
+	}
+
+	private static void invertString() {
+		String normal = "pao";
+
+		String invertida = "";
+
+		for (int posicao = 1; posicao < normal.length(); posicao++) {
+			invertida = invertida + normal.charAt(normal.length() - posicao);
+		}
+		
+		System.out.println(invertida);
+	}
+}

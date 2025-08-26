@@ -1,0 +1,7 @@
+package com.rafael.orientacaoAObjetos;
+
+public class CadastroDePessoa {
+	public static void main(String[] args) {
+		Pessoa numba = new Pessoa();
+	}
+}

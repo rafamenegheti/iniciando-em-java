@@ -1,0 +1,21 @@
+package com.rafael.orientacaoAObjetos;
+
+import java.text.ParseException;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+
+public class CadastroDePessoa {
+	
+	ArrayList<Pessoa> pessoaList = new ArrayList<>();
+	
+	Maternidade maternidade = new Maternidade();
+	
+	public void main(String[] args) throws ParseException {
+		new CadastroDePessoa().rodar();
+	}
+
+	private void rodar() throws ParseException {
+		Pessoa zumba = maternidade.nascer("Zumba Games", "masculino");
+		Pessoa zefrina = maternidade.nascer("Zefrina Silva", "feminino");
+	}
+}

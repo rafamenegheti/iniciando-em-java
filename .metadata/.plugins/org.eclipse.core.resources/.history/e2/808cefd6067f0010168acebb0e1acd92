@@ -1,0 +1,8 @@
+package com.rafael.orientacaoAObjetos;
+
+public class CadastroDePessoa {
+	public static void main(String[] args) {
+		Pessoa zumba = new Pessoa();
+		System.out.println(zumba);
+	}
+}

@@ -1,0 +1,38 @@
+package com.rafael.logica;
+
+import java.util.ArrayList;
+import java.util.Arrays;
+
+public class EstruturaDeRepeticao {
+	public static void main(String[] args) {
+		fibonacci(10);
+		listaDePalavras();
+	}
+
+	private static void listaDePalavras() {
+		ArrayList<String> palavraList = new ArrayList<>();
+		
+		palavraList.add("Zumba");
+		palavraList.add("Games");
+		palavraList.add("Jose");
+		palavraList.add("Lucas");
+		
+		for(String palavra : palavraList) {
+			System.out.println(palavra);
+		}
+		
+		palavraList.forEach(palavra -> {
+			System.out.println(palavra);
+		});
+	}
+	
+	private static void fibonacci(int numero) {
+		ArrayList<Integer> fibonacci = new ArrayList<>(Arrays.asList(0, 1));
+		
+		for(int i = 2; i < numero; i = i + 1) {
+			fibonacci.add(fibonacci.get(i - 1) + fibonacci.get(i - 2));
+		}
+		
+		System.out.print(fibonacci);
+	}
+}
